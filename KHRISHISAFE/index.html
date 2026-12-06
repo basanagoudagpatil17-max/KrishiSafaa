@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>KrishiSafe - Smart Farming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🌱 KrishiSafe</h1>
+    <p>Smart Farming for a Safer Future</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#scanner">Scanner</a>
+    <a href="#approval">Approval Checker</a>
+    <a href="#harvest">Harvest Calculator</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>Welcome to KrishiSafe</h2>
+    <p>Your Digital Agricultural Safety Assistant</p>
+    <input type="text" id="search"
+           placeholder="Search features...">
+</section>
+
+<div class="container">
+
+    <div class="card" id="scanner">
+        <h2>📷 Pesticide Scanner</h2>
+        <p>Upload a pesticide label image.</p>
+        <input type="file" id="image"
+               accept="image/*">
+        <button onclick="scanImage()">Upload Image</button>
+        <p id="scanResult"></p>
+    </div>
+
+    <div class="card" id="approval">
+        <h2>🛡️ Approval Checker</h2>
+        <p>Enter pesticide and crop details.</p>
+        <input type="text" id="pesticide"
+               placeholder="Pesticide name">
+        <input type="text" id="crop"
+               placeholder="Crop name">
+        <button onclick="checkApproval()">Check</button>
+        <p id="approvalResult"></p>
+    </div>
+
+    <div class="card" id="harvest">
+        <h2>📅 Harvest Calculator</h2>
+        <p>Calculate the earliest harvest date.</p>
+
+        <label>Application Date</label>
+        <input type="date" id="date">
+
+        <label>PHI (days from verified product label)</label>
+        <input type="number" id="phi" min="0">
+
+        <button onclick="calculateHarvest()">Calculate</button>
+        <p id="harvestResult"></p>
+    </div>
+
+    <div class="card">
+        <h2>🎤 Voice Assistant</h2>
+        <p>Ask your farming questions.</p>
+        <button onclick="startVoice()">Start Speaking</button>
+        <p id="voiceResult"></p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 KrishiSafe | Safe Farming, Healthy Future</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
